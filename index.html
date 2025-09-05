@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOODANG CLASS</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- header.header>.inner>h1.logo+button.btn-menu>i.hidden{메뉴} -->
+    <header class="header">
+      <div class="inner">
+        <h1 class="logo">
+          <a href="#"><img src="./img/logo.svg" alt="logo" /></a>
+        </h1>
+        <button class="btn-menu"><i class="hidden">메뉴</i></button>
+      </div>
+    </header>
+    <hr />
+    <!-- //e: header -->
+
+    <main class="main">
+      <section class="hero">
+        <!-- .visual-title>h2+p+a.cta{Get in Touch} -->
+        <div class="visual-title">
+          <h2>MOODANG CLASS</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur
+            eu velit nulla.
+          </p>
+          <a href="#" class="cta">Get in Touch</a>
+        </div>
+      </section>
+      <!-- //e: hero -->
+      <section class="team">
+        <div class="inner">
+          <!-- h3.sec-title+.team-slider -->
+          <h3 class="sec-title">awesome team</h3>
+          <div class="team-slider-wrap">
+            <!-- Slider main container -->
+            <div class="swiper team-slider">
+              <!-- Additional required wrapper -->
+              <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide">
+                  <!-- (fig>img)+dl>dt+dd -->
+                  <figure>
+                    <img src="./img/img-7.jpg" alt="고양이김마리1" />
+                  </figure>
+                  <dl>
+                    <dt>Marie Kim</dt>
+                    <dd>
+                      He's a very cute baby born in 2014. He's the pride of our
+                      family.
+                    </dd>
+                  </dl>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="./img/img-5.jpg" alt="고양이김마리2" />
+                  </figure>
+                  <dl>
+                    <dt>Cat, another name for love.</dt>
+                    <dd>
+                      Kim Marie is so cute. She's just so damn cute, and that's
+                      the best part. She has other qualities, but this is the
+                      best
+                    </dd>
+                  </dl>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="./img/img-6.jpg" alt="고양이김마리3" />
+                  </figure>
+                  <dl>
+                    <dt>Lovely Scottish Fold</dt>
+                    <dd>
+                      A Scottish Fold cat with folded ears. It's even cuter
+                      because of its plump belly.
+                    </dd>
+                  </dl>
+                </div>
+                ...
+              </div>
+              <!-- If we need pagination -->
+              <div class="swiper-pagination"></div>
+
+              <!-- If we need navigation buttons -->
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-button-next"></div>
+
+              <!-- If we need scrollbar -->
+              <div class="swiper-scrollbar"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- //e: team -->
+      <section class="story">
+        <div class="inner">
+          <!-- h3.sec-title+p -->
+          <h3 class="sec-title">Success Stories</h3>
+          <p>We do awesome work,check some of success stories so far</p>
+
+          <!-- .story-best+ul.story-list>li*6>a>fig>img -->
+          <div class="story-best">
+            <!-- fig+.story-con -->
+            <figure>
+              <img src="./img/img-1.jpg" alt="고양이김마리4" />
+            </figure>
+            <div class="story-con">
+              <div>
+                <!-- h4+p+a.view-project{View Project} -->
+                <h4>Lorem Ipsum Project</h4>
+                <p>
+                  Lorem Ipsum is simply dummy text of the printing and
+                  typesetting industry. Lorem Ipsum has been the industry's
+                  standard dummy text ever since the 1500s, when an unknown
+                  printer took a galley of type and scrambled it to make a type
+                  specimen book.
+                </p>
+                <a href="#" class="view-project">View Project</a>
+              </div>
+            </div>
+          </div>
+          <ul class="story-list">
+            <li>
+              <a href="#">
+                <figure><img src="./img/pic1.jpg" alt="" /></figure>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <figure><img src="./img/pic2.jpg" alt="" /></figure>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <figure><img src="./img/pic3.jpg" alt="" /></figure>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <figure><img src="./img/pic4.jpg" alt="" /></figure>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <figure><img src="./img/pic5.jpg" alt="" /></figure>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <figure><img src="./img/pic6.jpg" alt="" /></figure>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- //e: story -->
+      <section class="touch">
+        <div class="inner">
+          <!-- h3.sec-title+p -->
+          <h3 class="sec-title">get in touch</h3>
+          <p>We are communicative and social</p>
+          <!-- .map+.contant -->
+          <div class="map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3163.476198485447!2d127.04249001746248!3d37.54384302472063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca5005fac6cc3%3A0xd52e7b2d7e3774b7!2z7Luk7ZS87Iqk64uI7Y28IO2BtOuemOyLnSDshLHsiJgg65SU7YOA7JuM7KCQ!5e0!3m2!1sko!2skr!4v1757037702974!5m2!1sko!2skr"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <div class="contant"></div>
+
+          <!-- .contact-con+.contact-form -->
+          <div class="contact-con">
+            <!-- dl>(dt+dd)*3 -->
+            <dl>
+              <dt>Our Address</dt>
+              <dd>
+                7392 W Belt Line Rd undefined Round Rock, Alabama 65563 United
+                States
+              </dd>
+
+              <dt>E-mail</dt>
+              <dd>monica.roberts@example.com</dd>
+
+              <dt>Phone</dt>
+              <dd>+00 123-456-78900</dd>
+            </dl>
+          </div>
+          <div class="contact-form">
+            <form action="#">
+              <!-- .f-wrap>.f-row*3 -->
+              <div class="f-wrap">
+                <div class="f-row">
+                  <input type="text" placeholder="Your Name" />
+                  <input type="text" placeholder="Your E-mail" />
+                </div>
+
+                <div class="f-row">
+                  <input type="text" placeholder="Subject" />
+                </div>
+
+                <div class="f-row">
+                  <textarea
+                    name="#"
+                    id="#"
+                    placeholder="Type Massage Here..."
+                  ></textarea>
+                </div>
+                <!-- button:submit.btn-send{Send} -->
+                <button type="submit" class="btn-send">Send</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- //e: touch -->
+    </main>
+    <hr />
+    <!-- //e: main -->
+
+    <footer class="footer">
+      <div class="inner">
+        <!-- .foot-logo+p+ul.sns-list>li*3>a>img -->
+        <div class="foot-logo"><img src="./img/logo.svg" alt="logo" /></div>
+        <p>Copyright © 2020 moodang-teacher.com, All Rights Reserved.</p>
+        <ul class="sns-list">
+          <li>
+            <a href="#"><img src="./img/ico-facebook.svg" alt="페이스북" /></a>
+          </li>
+          <li>
+            <a href="#"><img src="./img/ico-x.svg" alt="트위터" /></a>
+          </li>
+          <li>
+            <a href="#"
+              ><img src="./img/ico-instagram.svg" alt="인스타그램"
+            /></a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+    <hr />
+    <!-- //e: footer -->
+  </body>
+</html>

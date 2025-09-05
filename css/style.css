@@ -5,3 +5,136 @@
   margin: 0 auto;
   background: rgba(255, 255, 0, 0.1);
 }
+
+.header {
+  /* posa+t4r+l50p+trftx */
+  position: absolute;
+  top: 4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  /* background: #000; */
+  z-index: 10;
+}
+/* nav 이동할때 필요한 부분 */
+.header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-menu {
+  width: 4.7rem;
+  height: 4.7rem;
+  background: url(../img/ico-menu.svg) no-repeat 50% 50%;
+}
+.hero {
+  height: 50.7rem;
+  background: url(../img/img-3.jpg) no-repeat 50% 50% / cover; /* cover넣어야지 사진이 꽉참 */
+  position: relative;
+}
+.visual-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  /* background: pink; */
+  text-align: center;
+  color: #fff;
+  width: 37.4rem;
+
+  display: flex;
+  /* fxdc */
+  flex-direction: column;
+  gap: 2.4rem;
+  align-items: center;
+}
+
+.visual-title h2 {
+  font-weight: 900;
+  font-size: 3.6rem;
+}
+.visual-title p {
+  font-size: 1.8rem;
+  width: 24rem;
+}
+
+.visual-title .cta {
+  font-weight: 900;
+  color: #fff;
+  background: var(--main-color);
+  padding: 1.4rem;
+  display: block;
+  width: 24rem;
+  border-radius: 3px; /* bdrs3 */
+}
+.visual-title .cta:hover {
+  background-color: var(--main-color2);
+}
+
+.main > section:not(:first-child) {
+  padding: 9rem 0 4.5rem;
+}
+.main > section:last-child {
+  padding-bottom: 9rem;
+}
+.sec-title {
+  text-align: center;
+  font-weight: 900;
+  font-size: 3rem;
+  color: var(--main-color);
+  text-transform: uppercase; /* ttu 대문자 표시 */
+  line-height: 1;
+}
+.sec-title p {
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 1.8rem;
+}
+.team-slider-wrap {
+  margin-top: 3rem;
+  position: relative;
+  padding-bottom: 3rem;
+}
+.team-slider-wrap .swiper-slide {
+  border: var(--line);
+  border-radius: 9px;
+  padding: 3.8rem 3.5rem;
+  min-height: 38rem;
+}
+.team-slider-wrap .swiper-slide figure {
+  width: 16rem;
+  aspect-ratio: 1/1; /* asr 일대일 비율 */
+  border-radius: 50%;
+  overflow: hidden; /* oh */
+  margin: 0 auto;
+}
+.team-slider-wrap .swiper-slide dl {
+  margin-right: 2.3rem;
+  text-align: center;
+}
+.team-slider-wrap .swiper-slide dl dt {
+  margin-top: 2.3rem;
+  font-weight: 700;
+  font-size: 2.2rem;
+  line-height: 1;
+  color: #444;
+}
+.team-slider-wrap .swiper-slide dl dd {
+  margin-top: 2.3rem;
+
+}
+.swiper-pagination {
+  bottom: 0 !important;
+}
+.swiper-pagination-bullet-active {
+  background: var(--main-color);
+}
+.story .inner {
+  background: var(--bg-light);
+  text-align: center;
+}
+.story-best figure {
+  width: 37.4rem;
+  height: 31.6rem;
+  overflow: hidden;
+}

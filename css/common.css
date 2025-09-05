@@ -4,8 +4,8 @@
 :root {
   /* fz62.5p -> 10px -->1rem */
   font-size: 62.5%;
-  --main-color: #d33434;
-  --main-color: #7a0202;
+  --main-color: #3a89f1;
+  --main-color2: #084da8;
   --text-color: #777777;
   --black20: rgba(0, 0, 0, 0.2);
   --line: 1px solid var(--black20);
@@ -52,6 +52,6 @@ body {
   font: 1.6rem /1.375 "Roboto", sans-serif;
   color: var(--text-color);
   word-break: keep-all; /* wbka */
-  overflow: hidden;
+  overflow-x: hidden;/* ovxh */
   min-width: 32rem;
 }

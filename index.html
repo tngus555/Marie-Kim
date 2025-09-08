@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MOODANG CLASS</title>
+    <title>Marie Kim</title>
     <link rel="stylesheet" href="./css/reset.css" />
     <link
       rel="stylesheet"
@@ -23,6 +23,13 @@
           <h1 class="logo">
             <a href="#"><img src="./img/logo.svg" alt="logo" /></a>
           </h1>
+          <!-- ul.gnb>li*4>a -->
+          <ul class="gnb">
+            <li><a href="#">TEAM</a></li>
+            <li><a href="#">STORY</a></li>
+            <li><a href="#">WORKS</a></li>
+            <li><a href="#">CONTACT</a></li>
+          </ul>
           <button class="btn-menu"><i class="hidden">메뉴</i></button>
         </nav>
       </div>
@@ -59,7 +66,7 @@
                     <img src="./img/img-7.jpg" alt="고양이김마리1" />
                   </figure>
                   <dl>
-                    <dt>Marie Kim</dt>
+                    <dt>Marie Kim Marie Kim Marie Kim Marie Kim</dt>
                     <dd>
                       He's a very cute baby born in 2014. He's the pride of our
                       family.
@@ -92,11 +99,11 @@
                   </dl>
                 </div>
               </div>
-              
+
               <!-- If we need navigation buttons -->
               <!-- <div class="swiper-button-prev"></div> -->
               <!-- <div class="swiper-button-next"></div> -->
-              
+
               <!-- If we need scrollbar -->
               <!-- <div class="swiper-scrollbar"></div> -->
             </div>
@@ -183,49 +190,49 @@
               referrerpolicy="no-referrer-when-downgrade"
             ></iframe>
           </div>
-          <div class="contant"></div>
+          <div class="contact">
+            <!-- .contact-con+.contact-form -->
+            <div class="contact-con">
+              <!-- dl>(dt+dd)*3 -->
+              <dl>
+                <dt>Our Address</dt>
+                <dd>
+                  7392 W Belt Line Rd undefined Round Rock, Alabama 65563 United
+                  States
+                </dd>
 
-          <!-- .contact-con+.contact-form -->
-          <div class="contact-con">
-            <!-- dl>(dt+dd)*3 -->
-            <dl>
-              <dt>Our Address</dt>
-              <dd>
-                7392 W Belt Line Rd undefined Round Rock, Alabama 65563 United
-                States
-              </dd>
+                <dt>E-mail</dt>
+                <dd>monica.roberts@example.com</dd>
 
-              <dt>E-mail</dt>
-              <dd>monica.roberts@example.com</dd>
+                <dt>Phone</dt>
+                <dd>+00 123-456-78900</dd>
+              </dl>
+            </div>
+            <div class="contact-form">
+              <form action="#">
+                <!-- .f-wrap>.f-row*3 -->
+                <div class="f-wrap">
+                  <div class="f-row">
+                    <input type="text" placeholder="Your Name" />
+                    <input type="text" placeholder="Your E-mail" />
+                  </div>
 
-              <dt>Phone</dt>
-              <dd>+00 123-456-78900</dd>
-            </dl>
-          </div>
-          <div class="contact-form">
-            <form action="#">
-              <!-- .f-wrap>.f-row*3 -->
-              <div class="f-wrap">
-                <div class="f-row">
-                  <input type="text" placeholder="Your Name" />
-                  <input type="text" placeholder="Your E-mail" />
+                  <div class="f-row">
+                    <input type="text" placeholder="Subject" />
+                  </div>
+
+                  <div class="f-row">
+                    <textarea
+                      name="#"
+                      id="#"
+                      placeholder="Type Massage Here..."
+                    ></textarea>
+                  </div>
+                  <!-- button:submit.btn-send{Send} -->
+                  <button type="submit" class="btn-send">Send</button>
                 </div>
-
-                <div class="f-row">
-                  <input type="text" placeholder="Subject" />
-                </div>
-
-                <div class="f-row">
-                  <textarea
-                    name="#"
-                    id="#"
-                    placeholder="Type Massage Here..."
-                  ></textarea>
-                </div>
-                <!-- button:submit.btn-send{Send} -->
-                <button type="submit" class="btn-send">Send</button>
-              </div>
-            </form>
+              </form>
+            </div>
           </div>
         </div>
       </section>
@@ -237,7 +244,7 @@
     <footer class="footer">
       <div class="inner">
         <!-- .foot-logo+p+ul.sns-list>li*3>a>img -->
-        <div class="foot-logo"><img src="./img/logo.svg" alt="logo" /></div>
+        <div class="foot-logo"><img src="./img/f-logo.svg" alt="logo" /></div>
         <p>Copyright © 2020 moodang-teacher.com, All Rights Reserved.</p>
         <ul class="sns-list">
           <li>

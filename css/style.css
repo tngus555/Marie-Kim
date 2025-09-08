@@ -1,9 +1,10 @@
 @charset "UTF-8";
 
 .inner {
+  width: 90.3382%;
   width: 37.4rem;
   margin: 0 auto;
-  background: rgba(255, 255, 0, 0.1);
+  /* background: rgba(255, 255, 0, 0.1); */
 }
 
 .header {
@@ -14,25 +15,32 @@
   transform: translateX(-50%);
   /* background: #000; */
   z-index: 10;
+  width: 100%;
 }
-/* nav 이동할때 필요한 부분 */
+
 .header nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
+.gnb {
+  display: none;
+}
 .btn-menu {
   width: 4.7rem;
   height: 4.7rem;
   background: url(../img/ico-menu.svg) no-repeat 50% 50%;
 }
+
 .hero {
   height: 50.7rem;
-  background: url(../img/img-3.jpg) no-repeat 50% 50% / cover; /* cover넣어야지 사진이 꽉참 */
+  background: url(../img/img-2.jpg) no-repeat 50% 50% / cover;
   position: relative;
 }
+
 .visual-title {
+  /* posa+t50p+l50p+trft */
   position: absolute;
   top: 50%;
   left: 50%;
@@ -41,133 +49,353 @@
   text-align: center;
   color: #fff;
   width: 37.4rem;
+  width: 90.3382%;
 
   display: flex;
-  /* fxdc */
-  flex-direction: column;
+  flex-direction: column; /* fxdc */
   gap: 2.4rem;
   align-items: center;
 }
 
 .visual-title h2 {
+  /* fw900+fz3.6r */
   font-weight: 900;
   font-size: 3.6rem;
+  font-size: clamp(3.6rem, 7vw, 6rem);
 }
 .visual-title p {
   font-size: 1.8rem;
+  font-size: clamp(1.8rem, 5.5vw, 3rem);
   width: 24rem;
+  width: 64.1711%;
+  /* max (A,B) 둘중에 큰 값 선택*/
+  width: clamp(24rem, 50vw, 64.1711%);
 }
-
 .visual-title .cta {
-  font-weight: 900;
-  color: #fff;
-  background: var(--main-color);
-  padding: 1.4rem;
   display: block;
+  background: var(--main-color);
+  color: #fff;
+  padding: 1.4rem;
   width: 24rem;
+  width: 64.1711%;
+  font-weight: 900;
   border-radius: 3px; /* bdrs3 */
-}
-.visual-title .cta:hover {
-  background-color: var(--main-color2);
 }
 
 .main > section:not(:first-child) {
-  padding: 9rem 0 4.5rem;
+  padding: 9rem 0;
 }
+
 .main > section:last-child {
   padding-bottom: 9rem;
 }
+
 .sec-title {
   text-align: center;
+  /* fw900+fz3r+c */
   font-weight: 900;
   font-size: 3rem;
   color: var(--main-color);
-  text-transform: uppercase; /* ttu 대문자 표시 */
+  text-transform: uppercase; /* ttu */
   line-height: 1;
 }
-.sec-title p {
+
+.sec-title + p {
+  /* fz2r+tac+mt1.8r */
   font-size: 2rem;
   text-align: center;
   margin-top: 1.8rem;
 }
+
 .team-slider-wrap {
   margin-top: 3rem;
-  position: relative;
-  padding-bottom: 3rem;
+  position: relative; /* 절대배치되는 swiper-pagination의 기준 */
+  padding-bottom: 5rem;
 }
+
 .team-slider-wrap .swiper-slide {
   border: var(--line);
-  border-radius: 9px;
+  border-radius: 9px; /* bdrs9 */
   padding: 3.8rem 3.5rem;
+  text-align: center;
   min-height: 38rem;
 }
+
 .team-slider-wrap .swiper-slide figure {
   width: 16rem;
-  aspect-ratio: 1/1; /* asr 일대일 비율 */
-  border-radius: 50%;
-  overflow: hidden; /* oh */
+  aspect-ratio: 1/1; /* asr */
+  border-radius: 50%; /* bdrs50p */
+  overflow: hidden;
   margin: 0 auto;
 }
+
 .team-slider-wrap .swiper-slide dl {
-  margin-right: 2.3rem;
-  text-align: center;
-}
-.team-slider-wrap .swiper-slide dl dt {
   margin-top: 2.3rem;
+}
+
+.team-slider-wrap .swiper-slide dl dt {
+  /* fw700+fz2.2r+lh1+c#444 */
+  font-weight: 700;
+  font-size: 2.2rem;
+  line-height: 1;
+  color: #444;
+
+  /* 한 줄 말 줄임 */
+  display: block;
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  /* border: 1px solid #f00; */
+}
+.team-slider-wrap .swiper-slide dl dd {
+  margin-top: 2.3rem;
+
+  /* 여러줄 말줄임표시 */
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* 줄 수 */
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.swiper-pagination {
+  bottom: 0 !important;
+}
+.swiper-padination-lock {
+  display: block;
+}
+.swiper-pagination-bullet-active {
+  background: var(--main-color);
+}
+.story {
+  background: var(--bg-light2);
+}
+
+.story-con {
+  background: #fff;
+  width: 37.4rem;
+  border: var(--line);
+
+  /* border: 1px solid #000; */
+  padding: 5rem 4.3rem;
+}
+
+.story-con > div h4 {
+  font-weight: 900;
+  font-size: 2.4rem;
+  color: #222;
+  line-height: 1;
+}
+.story-con > div p {
+  margin-top: 2rem;
+}
+
+.story-con > div .view-project {
+  margin-top: 2rem;
+  text-align: center;
+  font-weight: 900;
+  background: var(--main-color);
+  color: #fff;
+  line-height: 1.2;
+  height: 4.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 3px;
+  /* bdrs4 */
+}
+.story-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 2.5rem;
+}
+.story-list li {
+  flex: 1 1 50%;
+  /* aspect-ratio: 1/0.8235;   */
+  /* 이거하면 크기는 맞출 수 있는데, 사진이 깨짐 */
+}
+.map {
+  aspect-ratio: 1/1.1658;
+  margin-top: 4.2rem;
+}
+.contact {
+  flex-direction: column;
+  display: flex;
+}
+
+.contact-con {
+  /* border: 1px solid #000; */
+  /* p6.9r3-3.7r-4.3r */
+  padding: 6.9rem 3px 3.7rem 4.3rem;
+  padding: 16.6667vw 8.9372vw 10.3865vw;
+}
+.contact-con dt {
   font-weight: 700;
   font-size: 2.2rem;
   line-height: 1;
   color: #444;
 }
-.team-slider-wrap .swiper-slide dl dd {
-  margin-top: 2.3rem;
+.contact-con dt:not(:first-child) {
+  margin-top: 5.6rem;
 }
-.swiper-pagination {
-  bottom: 0 !important;
+.contact-con dd {
+  margin-top: 1.3rem;
+  line-height: 1.375;
+  color: #777;
 }
-.swiper-pagination-bullet-active {
-  background: var(--main-color);
+.f-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
-.story .inner {
+
+.f-wrap .f-row {
+  /* height: 5rem; */
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.f-wrap .f-row input {
+  flex: 1 1 5rem;
+  /* width: 100%; */
+  /* height: 100%; */
+  /* height: 5rem; */
   background: var(--bg-light);
-  width: 100%;
-  height: 100%;
+  border-radius: 6px;
+  padding: 1.4rem 2.4rem;
 }
-.story .inner p {
-  /* text-align: center; */
-  font-size: 2rem;
-  margin-top: 1.8rem;
-  /* color: var(--text-color); */
+.f-wrap .f-row textarea {
+  height: 20rem;
+  border-radius: 6px;
+  background: var(--bg-light);
+  padding: 1.4rem 2.4rem;
 }
-.story-best figure {
-  width: 37.4rem;
-  height: 31.6rem;
-  overflow: hidden;
-  margin-top: 3.6rem;
-}
-.story-best .story-con {
-  background: #fff;
-  width: 37.4rem;
-  border: var(--line);
-  padding: 5rem 4.4rem;
-}
-.story-best .story-con h4 {
+
+::placeholder {
   font-weight: 900;
-  font-size: 2.4rem;
-  color: #000;
+  line-height: 1.375;
+  color: #adb3ba;
 }
-.view-project {
-  margin-top: 2rem;
-  text-align: center;
+
+.f-wrap .btn-send {
+  height: 4.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   font-weight: 900;
   color: #fff;
+  border-radius: 6px;
   background: var(--main-color);
-  padding: 1.4rem;
-  display: block;
-  width: 24rem;
-  border-radius: 3px; /* bdrs3 */
 }
-.view-project:hover {
-  background-color: var(--main-color2);
-  color: #fff;
+.footer .inner {
+  display: flex;
+  flex-direction: column; /* 줄바꿈 */
+  gap: 3.1rem;
+  align-items: center;
 }
+.footer {
+  background: var(--bg-dark);
+  padding: 5.2rem 0 6rem;
+  gap: 3.1rem;
+  align-items: center;
+}
+.footer p {
+  text-align: center;
+  font-weight: 700;
+  line-height: 1.8;
+  font-size: 1.2rem;
+}
+.sns-list {
+  display: flex;
+  gap: 0.9rem;
+}
+
+/* 태블릿 디자인 */
+
+@media (min-width: 1024px) {
+  .inner {
+    width: 98.3rem;
+    width: 95.9961%;
+  }
+  /* .team-slider-wrap .swiper-slide {
+    min-height: 42rem;
+  } */
+  .story-best {
+    display: flex;
+    flex-direction: row;
+  }
+  .story-best > * {
+    flex: 1 1 50%;
+  }
+  .story-list {
+    gap: 3rem;
+  }
+  .story-list li {
+    flex: 1 1 40%;
+  }
+  .map {
+    aspect-ratio: 1/0.61;
+  }
+  .contact-con {
+    padding: 9.7656vw 16.5039vw;
+  }
+  .contact-form {
+    width: 64, 6rem;
+    width: 65.7172%;
+    margin: 0 auto;
+  }
+  .f-wrap .f-row {
+    flex-direction: row;
+  }
+
+  .f-wrap .f-row input,
+  .f-wrap .f-row textarea {
+    flex: 1 1 45%;
+  }
+  .footer .inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .footer p {
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 1170px) {
+  .inner {
+    width: 117rem;
+  }
+  .gnb {
+    display: flex;
+  }
+  .gnb > li > a {
+    display: block;
+    padding: 1rem 2.5rem;
+    font-weight: 900;
+    color: #fff;
+  }
+  .btn-menu {
+    display: none;
+  }
+  .story-list li {
+    flex: 1 1 30%;
+  }
+  .contact {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 3rem;
+    margin-top: 3.4rem;
+  }
+  .contact-con {
+    width: 47rem;
+    padding: 2rem 6rem;
+  }
+  .contact-form {
+    width: 67rem;
+  }
+}
+
+/* 웹 디자인 */

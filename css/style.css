@@ -77,7 +77,8 @@
   color: #fff;
   padding: 1.4rem;
   width: 24rem;
-  width: 64.1711%;
+  /* width: 64.1711%; */
+  width: 30%;
   font-weight: 900;
   border-radius: 3px; /* bdrs3 */
 }
@@ -207,14 +208,19 @@
   /* bdrs4 */
 }
 .story-list {
-  display: flex;
-  flex-wrap: wrap;
+
+  /* display: flex; */
+  /* flex-wrap: wrap; */
   margin-top: 2.5rem;
+  column-count: auto;
+  column-width: 300px; /* cilumn 하나의 크기 */
+  column-gap: 0;
 }
 .story-list li {
-  flex: 1 1 50%;
+  /* flex: 1 1 50%; */
   /* aspect-ratio: 1/0.8235;   */
   /* 이거하면 크기는 맞출 수 있는데, 사진이 깨짐 */
+  margin-bottom: 2rem;
 }
 .map {
   aspect-ratio: 1/1.1658;
@@ -330,12 +336,6 @@
   .story-best > * {
     flex: 1 1 50%;
   }
-  .story-list {
-    gap: 3rem;
-  }
-  .story-list li {
-    flex: 1 1 40%;
-  }
   .map {
     aspect-ratio: 1/0.61;
   }
@@ -380,9 +380,7 @@
   .btn-menu {
     display: none;
   }
-  .story-list li {
-    flex: 1 1 30%;
-  }
+
   .contact {
     display: flex;
     flex-direction: row-reverse;
